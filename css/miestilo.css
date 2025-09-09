@@ -1,0 +1,114 @@
+body{
+    background-color: beige;
+}
+
+body{
+    background-color: beige;
+}
+
+.color_menu {
+    background-color: black;
+
+}
+
+#topbar {
+    background-color: #106eea;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#topbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.margen-10-izquierda {
+    margin-left: 10px;
+}
+
+#menu {
+    padding-top: 10px;
+    padding-bottom: 10px,
+}
+
+#menu a {
+    color: black;
+    text-decoration: none;
+}
+
+.textomediano {
+    font-size: 30px !important;
+    font-weight: none;
+}
+
+#hero {
+    background-image: url('../img/welcome.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+.sombras {
+    box-shadow: #63636333 0px 2px 8px 0px;
+}
+
+#info-extra {
+    padding-top: 30 px;
+    padding-bottom: 60px;
+}
+
+.margen-arriba-30 {
+    padding-top: 30px;
+}
+
+.margen-abajo-30 {
+    padding-bottom: 30px;
+}
+
+.margen-arriba-y-abajo-60 {
+    padding-top: 60px;
+    padding-bottom: #106eea;
+}
+
+.icono-grande {
+    font-size: 50px;
+    color: #106eea;
+}
+
+.margen_lado-20 {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.titulo_pequeno_azul {
+    color: #106eea;
+    font-weight: bold;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.azulito {
+    color: #106eea;
+}
+
+#aboutus {
+    padding-top: 130px;
+    padding-bottom: 130px;
+    background: color #f5f5f5;
+
+}
+
+.hero2{
+    background-color: #106eea;
+    color: white;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.margen_lados{
+    padding-left: 10px;
+    padding-right: 10px;
+}
